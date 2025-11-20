@@ -1,5 +1,8 @@
 package butikken;
 
+import java.util.Arrays;
+import java.util.Collections;
+
 public class Vare {
     private int id;
     private String name;
@@ -25,5 +28,24 @@ public class Vare {
         this.isAvailable = isAvailable;
     }
 
+    public int getId(){
+        return id;
+    }
+
+    public String getName(){
+        return name;
+    }
+
+    public double getPrice(){
+        return price;
+    }
+
+    public int getQuantity(){
+        return quantity;
+    }
+
+    public String getUnit(){
+        return unit;
+    }
 
 }
